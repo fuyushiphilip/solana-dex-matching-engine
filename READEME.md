@@ -98,7 +98,7 @@ For full details, see the [programs](./programs) directory.
 flowchart TD
     A[Client] -->|PlaceOrder| B[Market Account]
     B --> C[Orderbook: Bids/Asks Slabs]
-    A -->|MatchOrders (Crank)| D[Matching Logic]
+    A -->|MatchOrders Crank| D[Matching Logic]
     D -->|Partial Fills| C
     D -->|Events| E[Event Queue]
     E --> F[Off-chain Indexer/UI]
